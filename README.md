@@ -1,2 +1,2 @@
 # Quiz_game
-My first python mine Quiz_game project .
+My first python mini Quiz_game project .
